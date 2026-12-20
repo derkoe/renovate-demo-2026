@@ -1,4 +1,4 @@
-FROM maven:3-eclipse-temurin-11@sha256:5a781a7e008965e5631baa8240150d81e0de730377112f58b8c30a0a28c3e570 as builder
+FROM maven:3-eclipse-temurin-11@sha256:c5011fa61a5acc7e5b5e3010e89227383d739a1388fbad8d8a1ab7230a50e359 as builder
 
 WORKDIR /build
 COPY . .
